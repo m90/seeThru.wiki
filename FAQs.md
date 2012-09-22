@@ -1,0 +1,13 @@
+### I copied your demo page to my server and nothing happens! What's wrong?
+
+JavaScript's canvas manipulation methods are subject to cross domain security restrictions. This means: the video's source files have to be requested from the exact same domain as the host HTML document. Everything else will throw a DOM Exception (that you should also be able to see in your console).
+This means: if you want to use the demo pages on your server / machine you will have to copy the media files as well. They are also available in the repo (`/media`).
+
+
+### How do you generate the source files?
+
+This can be done using almost any GUI based editing package. An example of how to do it in Adobe After Effects is included in the main README. If you're a 1337 500p4 h4x0r you can probably do this using ffmpeg as well.
+
+### I'm trying to bind mouse events to the video, but it's not working!
+
+Keep in mind that after initializing `.seeThru` you are dealing with a canvas representation of your actual video element. The visible canvas element will route mouse events through to the video and make it echo these events, yet if you are having problems in this area it might be a **very good** starting point.
