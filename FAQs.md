@@ -1,7 +1,7 @@
 ### I copied your demo page to my server and nothing happens! What's wrong?
 
 JavaScript's canvas manipulation methods are subject to cross domain security restrictions. This means: the video's source files have to be requested from the exact same domain as the host HTML document. Everything else will throw a DOM Exception (that you should also be able to see in your console).
-This means: if you want to use the demo pages on your server / machine you will have to copy the media files as well. They are also available in the repo (`/media`).
+This means: if you want to use the demo pages on your server / machine you will have to copy the media files as well (instead of still linking to the files from the demos). They are also available in the repo (`/media`).
 
 
 ### How do you generate the source files?
