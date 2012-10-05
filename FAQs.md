@@ -10,4 +10,4 @@ This can be done using almost any GUI based editing package. An example of how t
 
 ### I'm trying to bind mouse events to the video, but it's not working!
 
-Keep in mind that after initializing `.seeThru` you are dealing with a canvas representation of your actual video element. The visible canvas element will route mouse events through to the video and make it echo these events, yet if you are having problems in this area it might be a **very good** starting point.
+Keep in mind that after initializing `.seeThru` you are dealing with a canvas representation of your actual video element (which is hidden!). The visible canvas element will route mouse events through to the video and make it echo these events, yet if you are having problems in this area it might be a **very good** starting point.
