@@ -1,3 +1,7 @@
+### I was looking for `jquery-seeThru` but somehow ended up here. What happened?
+
+v2.0.0 is now completely dependency free, so it would have been silly to still use the jquery-prefix. v2.0.0 will still [work as a jQuery-plugin](https://github.com/m90/seeThru#usage-as-a-jquery-plugin) (although there might be details breaking when updating so double-check that first please). Old 1.x.x can still be [downloaded](https://github.com/m90/seeThru/tree/master/dist) and you can also still access the [old README](https://github.com/m90/seeThru/tree/2a82bcf09cdfd2af0694bb63ca2ad54547cf0d58)
+
 ### I copied your demo page to my server and nothing happens! What's wrong?
 
 JavaScript's canvas manipulation methods are subject to cross domain security restrictions. This means: the video's source files have to be requested from the exact same domain as the host HTML document. Everything else will throw a DOM Exception (that you should also be able to see in your console).
